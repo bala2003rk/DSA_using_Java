@@ -1,4 +1,4 @@
-package Linked_list.implementation;
+package Linked_list.Implementation;
 
 // A node stores one value and a reference to the next node in the list.
 class Node{

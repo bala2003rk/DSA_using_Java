@@ -1,4 +1,4 @@
-package Linked_list;
+package Linked_list.Implementation;
 
 // A doubly circular node links to both neighbors, including around the ends.
 class DoublyCircularNode{

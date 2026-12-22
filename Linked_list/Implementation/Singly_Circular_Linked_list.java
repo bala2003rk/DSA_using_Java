@@ -1,4 +1,4 @@
-package Linked_list;
+package Linked_list.Implementation;
 
 // A singly circular node points forward and eventually back to head.
 class SinglyCircularNode{

@@ -1,4 +1,4 @@
-package Linked_list;
+package Linked_list.Implementation;
 
 // A doubly linked node stores references to both neighboring nodes.
 class DoublyNode{

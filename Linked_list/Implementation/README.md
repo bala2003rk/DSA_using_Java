@@ -7,7 +7,7 @@ This folder contains the four main singly/doubly and linear/circular linked-list
 - [Singly_Circular_Linked_list.java](Singly_Circular_Linked_list.java)
 - [Doubly_Circular_Linked_list.java](Doubly_Circular_Linked_list.java)
 
-All files use the `Linked_list.implementation` package.
+All files use the `Linked_list.Implementation` package.
 
 Compile the implementations:
 
