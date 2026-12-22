@@ -1,5 +1,6 @@
 package Linked_list;
 
+// A node stores one value and a reference to the next node in the list.
 class Node{
     int data;
     Node next;
@@ -10,8 +11,10 @@ class Node{
 }
 public class Singly_Linked_list {
 
+    // head points to the first node; it is null when the list is empty.
     static Node head;
 
+    // Inserts a new node at the start of the list.
     static void insertAtBegin(int data){
         Node node = new Node(data);
         if(head == null){
@@ -22,6 +25,7 @@ public class Singly_Linked_list {
         head = node;
     }
 
+    // Inserts a node at a zero-based position.
     static void insertAtPosition(int data, int position){
         Node node = new Node(data);
         if(position == 0){
@@ -41,6 +45,7 @@ public class Singly_Linked_list {
         temp.next = node;
     }
 
+    // Inserts a new node after the last node.
     static void insertAtEnd(int data){
         Node node = new Node(data);
         if(head == null){
@@ -54,6 +59,7 @@ public class Singly_Linked_list {
         temp.next = node;
     }
 
+    // Removes the first node.
     static void deleteAtBegin(){
         if(head == null){
             return;
@@ -61,6 +67,7 @@ public class Singly_Linked_list {
         head = head.next;
     }
 
+    // Removes the last node.
     static void deleteAtEnd(){
         if(head == null){
             return;
@@ -76,6 +83,7 @@ public class Singly_Linked_list {
         temp.next = null;
     }
 
+    // Removes the node at a zero-based position.
     static void deleteAtPosition(int position){
         if(head == null){
             return;
@@ -99,10 +107,12 @@ public class Singly_Linked_list {
         temp.next = temp.next.next;
     }
 
+    // Removes every node by making the list empty.
     static void clear(){
         head = null;
     }
 
+    // Updates the value at a zero-based position.
     static boolean updateNodeValue(int position, int newData){
         if(position < 0){
             return false;
@@ -122,6 +132,7 @@ public class Singly_Linked_list {
         return true;
     }
 
+    // Prints the list from head to the end.
     static void display(){
         Node temp = head;
         while(temp != null){
@@ -130,6 +141,7 @@ public class Singly_Linked_list {
         }
     }
 
+    // Checks whether the list contains a value.
     static boolean contains(int data){
         Node temp = head;
         while(temp != null){
@@ -141,6 +153,7 @@ public class Singly_Linked_list {
         return false;
     }
 
+    // Returns the zero-based position of a value, or -1 if not found.
     static int findPosition(int data){
         Node temp = head;
         int position = 0;
@@ -154,6 +167,7 @@ public class Singly_Linked_list {
         return -1;
     }
 
+    // Searches for a value and returns its node, or null if not found.
     static Node search(int data){
         Node temp = head;
         while(temp != null){
@@ -165,6 +179,7 @@ public class Singly_Linked_list {
         return null;
     }
 
+    // Reverses links so the original last node becomes head.
     static void reverse(){
         Node previous = null;
         Node current = head;
@@ -177,6 +192,7 @@ public class Singly_Linked_list {
         head = previous;
     }
 
+    // Counts the number of nodes in the list.
     static int length(){
         int count = 0;
         Node temp = head;
@@ -187,6 +203,7 @@ public class Singly_Linked_list {
         return count;
     }
 
+    // Finds the middle node using slow and fast pointers.
     static Node middleNode(){
         if(head == null){
             return null;
@@ -200,10 +217,12 @@ public class Singly_Linked_list {
         return slow;
     }
 
+    // Sorts the list in ascending order using merge sort.
     static void sort(){
         head = mergeSort(head);
     }
 
+    // Recursively divides the list into two halves.
     static Node mergeSort(Node currentHead){
         if(currentHead == null || currentHead.next == null){
             return currentHead;
@@ -218,6 +237,7 @@ public class Singly_Linked_list {
         return merge(left, right);
     }
 
+    // Returns the middle of a sublist for merge sort.
     static Node middleNode(Node start){
         Node slow = start;
         Node fast = start.next;
@@ -231,6 +251,7 @@ public class Singly_Linked_list {
         return slow;
     }
 
+    // Merges two sorted sublists into one sorted list.
     static Node merge(Node left, Node right){
         Node dummy = new Node(0);
         Node tail = dummy;
@@ -254,6 +275,7 @@ public class Singly_Linked_list {
         return dummy.next;
     }
 
+    // Uses Floyd's slow and fast pointers to detect a cycle.
     static boolean hasCycle(){
         Node slow = head;
         Node fast = head;
