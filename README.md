@@ -24,6 +24,23 @@ The implementation in [Linked_list/Singly_Linked_list.java](Linked_list/Singly_L
 - Ascending merge sort
 - Cycle detection using Floyd's slow and fast pointers
 
+The linked-list section also contains:
+
+- [Linked_list/Doubly_Linked_list.java](Linked_list/Doubly_Linked_list.java): doubly linked list
+- [Linked_list/Singly_Circular_Linked_list.java](Linked_list/Singly_Circular_Linked_list.java): singly circular linked list
+- [Linked_list/Doubly_Circular_Linked_list.java](Linked_list/Doubly_Circular_Linked_list.java): doubly circular linked list
+
+Each implementation provides the same core set of operations: beginning/end/position insertion and deletion, clear, node-value update, display, contains/search/position lookup, reverse, length, middle node, sort, and cycle detection. Circular lists use tail links that wrap back to `head`.
+
+### Linked-list variants
+
+| Variant | Each node links to | End behavior |
+| --- | --- | --- |
+| Singly linked | Next node | Last node points to `null` |
+| Doubly linked | Previous and next nodes | Ends point to `null` |
+| Singly circular | Next node | Last node points to `head` |
+| Doubly circular | Previous and next nodes | Both ends wrap to the opposite end |
+
 ### Complexity
 
 | Operation | Time complexity |
