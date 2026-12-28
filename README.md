@@ -56,4 +56,19 @@ Each implementation provides the same core set of operations: beginning/end/posi
 | Merge sort | O(n log n) |
 | Cycle detection | O(n) |
 
+## Other Data Structure Families
+
+The repository also contains Stack, Queue, Hash Table, Tree, Graph, and Trie sections. Queue includes queue variants such as array/circular queue, deque, and priority queue/heap.
+
+| Folder | Contents |
+| --- | --- |
+| [Stack](Stack/) | Array and linked-stack implementations, plus important-problem index |
+| [Queue](Queue/) | Array/circular queue, deque, and priority queue implementations |
+| [Hash_Table](Hash_Table/) | Separate-chaining hash table implementation |
+| [Tree](Tree/) | Binary search tree implementation |
+| [Graph](Graph/) | Adjacency-list graph implementation |
+| [Trie](Trie/) | Standard trie implementation |
+
+Each family has an `Implementation` folder and an `Important_Problems` folder with 50 indexed interview topics. The initial problem files compile and provide runnable family demonstrations; implementations of each named algorithm can be expanded problem by problem.
+
 Extra space used by the iterative reversal and cycle detection is O(1). Merge sort uses additional stack and node-allocation space associated with recursive sorting.
