@@ -1,6 +1,27 @@
 package Queue.Implementation;
-public class PriorityQueue {
-  private final java.util.PriorityQueue<Integer> values=new java.util.PriorityQueue<>();
-  public void offer(int v){ values.offer(v); } public Integer poll(){ return values.poll(); } public Integer peek(){ return values.peek(); }
-  public static void main(String[] args){ PriorityQueue q=new PriorityQueue(); q.offer(20); q.offer(10); System.out.println(q.peek()); }
+
+import java.util.Comparator;
+
+/** Comparator-based priority queue backed by Java's heap implementation. */
+public class PriorityQueue<T> {
+  private final java.util.PriorityQueue<T> values;
+
+  public PriorityQueue(Comparator<? super T> comparator) {
+    values = new java.util.PriorityQueue<>(comparator);
+  }
+
+  public void offer(T value) { values.offer(value); }
+  public T poll() { return values.poll(); }
+  public T peek() { return values.peek(); }
+  public boolean remove(T value) { return values.remove(value); }
+  public boolean contains(T value) { return values.contains(value); }
+  public boolean isEmpty() { return values.isEmpty(); }
+  public int size() { return values.size(); }
+  public void clear() { values.clear(); }
+
+  public static void main(String[] args) {
+    PriorityQueue<Integer> queue = new PriorityQueue<>(Integer::compare);
+    queue.offer(30); queue.offer(10); queue.offer(20);
+    System.out.println(queue.poll() + " " + queue.poll());
+  }
 }
