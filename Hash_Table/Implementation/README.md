@@ -1,3 +1,10 @@
-# Hash_Table Implementations
+# Hash Table Implementations
 
-Types and implementations for Hash_Table belong in this folder.
+- [HashMapSeparateChaining.java](HashMapSeparateChaining.java): string-to-integer map with separate chaining, rehashing, update/remove/search/list operations.
+- [OpenAddressingHashMap.java](OpenAddressingHashMap.java): string-to-integer map with linear probing, tombstones, rehashing, and standard map operations.
+
+Compile:
+
+```powershell
+javac Hash_Table\Implementation\*.java
+```
