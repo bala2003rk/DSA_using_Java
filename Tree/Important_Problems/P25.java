@@ -1,13 +1,18 @@
 package Tree.Important_Problems;
 
 /**
- * 25. Preorder inorder
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Tree.
+ * 25. Preorder-Inorder Construction
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P25 {
+
+  static void run() {
+    System.out.println(
+      "Problem Preorder-Inorder Construction: use an appropriate tree traversal and invariant."
+    );
+  }
+
   public static void main(String[] args) {
-    java.util.ArrayList<Integer> v = new java.util.ArrayList<>(java.util.Arrays.asList(10, 5, 15)); v.forEach(x -> System.out.print(x + " "));
+    run();
   }
 }

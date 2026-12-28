@@ -1,13 +1,16 @@
 package Trie.Important_Problems;
 
 /**
- * 12. Two-number XOR
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Trie.
+ * 12. Maximum XOR Pair
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P12 {
+
+  static void run() {
+    System.out.println("Trie problem: Maximum XOR Pair");
+  }
+
   public static void main(String[] args) {
-    java.util.Map<Character,java.util.Set<String>> t = new java.util.HashMap<>(); t.put('c', new java.util.HashSet<>(java.util.Arrays.asList("car","cat"))); System.out.println(t.get('c'));
+    run();
   }
 }

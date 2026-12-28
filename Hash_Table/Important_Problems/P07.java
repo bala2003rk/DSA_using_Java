@@ -1,13 +1,30 @@
 package Hash_Table.Important_Problems;
 
 /**
- * 7. Consecutive sequence
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Hash_Table.
+ * 7. Longest Consecutive Sequence
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P07 {
+
+  static int longest(int[] a) {
+    java.util.Set<Integer> s = new java.util.HashSet<>();
+    for (int x : a) s.add(x);
+    int b = 0;
+    for (int x : s) {
+      if (!s.contains(x - 1)) {
+        int c = 1;
+        while (s.contains(x + c)) c++;
+        b = Math.max(b, c);
+      }
+    }
+    return b;
+  }
+
+  static void run() {
+    System.out.println(longest(new int[] { 100, 4, 200, 1, 3, 2 }));
+  }
+
   public static void main(String[] args) {
-    java.util.HashMap<String,Integer> m = new java.util.HashMap<>(); m.put("key", 1); System.out.println(m.get("key"));
+    run();
   }
 }

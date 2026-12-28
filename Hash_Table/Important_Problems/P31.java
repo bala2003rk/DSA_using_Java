@@ -1,13 +1,19 @@
 package Hash_Table.Important_Problems;
 
 /**
- * 31. Set matrix zeroes
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Hash_Table.
+ * 31. Set Matrix Zeroes
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P31 {
+
+  static void run() {
+    java.util.HashMap<String, Integer> map = new java.util.HashMap<>();
+    map.put("apple", 10);
+    map.put("banana", 20);
+    System.out.println(map);
+  }
+
   public static void main(String[] args) {
-    java.util.HashMap<String,Integer> m = new java.util.HashMap<>(); m.put("key", 1); System.out.println(m.get("key"));
+    run();
   }
 }

@@ -1,13 +1,18 @@
 package Tree.Important_Problems;
 
 /**
- * 15. Balanced
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Tree.
+ * 15. Balanced Binary Tree
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P15 {
+
+  static void run() {
+    System.out.println(
+      "Problem Balanced Binary Tree: use an appropriate tree traversal and invariant."
+    );
+  }
+
   public static void main(String[] args) {
-    java.util.ArrayList<Integer> v = new java.util.ArrayList<>(java.util.Arrays.asList(10, 5, 15)); v.forEach(x -> System.out.print(x + " "));
+    run();
   }
 }

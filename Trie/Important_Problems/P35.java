@@ -1,13 +1,16 @@
 package Trie.Important_Problems;
 
 /**
- * 35. Prefix groups
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Trie.
+ * 35. Prefix Groups
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P35 {
+
+  static void run() {
+    System.out.println("Trie problem: Prefix Groups");
+  }
+
   public static void main(String[] args) {
-    java.util.Map<Character,java.util.Set<String>> t = new java.util.HashMap<>(); t.put('c', new java.util.HashSet<>(java.util.Arrays.asList("car","cat"))); System.out.println(t.get('c'));
+    run();
   }
 }

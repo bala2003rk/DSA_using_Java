@@ -1,13 +1,18 @@
 package Tree.Important_Problems;
 
 /**
- * 44. House robber
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Tree.
+ * 44. House Robber III
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P44 {
+
+  static void run() {
+    System.out.println(
+      "Problem House Robber III: use an appropriate tree traversal and invariant."
+    );
+  }
+
   public static void main(String[] args) {
-    java.util.ArrayList<Integer> v = new java.util.ArrayList<>(java.util.Arrays.asList(10, 5, 15)); v.forEach(x -> System.out.print(x + " "));
+    run();
   }
 }

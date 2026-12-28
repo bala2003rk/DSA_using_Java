@@ -1,13 +1,36 @@
 package Tree.Important_Problems;
 
 /**
- * 4. Traversals
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Tree.
+ * 4. Tree Traversals
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P04 {
+
+  static class N {
+
+    int v;
+    N l, r;
+
+    N(int v) {
+      this.v = v;
+    }
+  }
+
+  static void inorder(N n) {
+    if (n == null) return;
+    inorder(n.l);
+    System.out.print(n.v + " ");
+    inorder(n.r);
+  }
+
+  static void run() {
+    N r = new N(2);
+    r.l = new N(1);
+    r.r = new N(3);
+    inorder(r);
+  }
+
   public static void main(String[] args) {
-    java.util.ArrayList<Integer> v = new java.util.ArrayList<>(java.util.Arrays.asList(10, 5, 15)); v.forEach(x -> System.out.print(x + " "));
+    run();
   }
 }

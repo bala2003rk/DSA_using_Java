@@ -1,13 +1,33 @@
 package Trie.Important_Problems;
 
 /**
- * 19. Word break
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Trie.
+ * 19. Word Break
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P19 {
+
+  static boolean wordBreak(String s, java.util.Set<String> d) {
+    boolean[] b = new boolean[s.length() + 1];
+    b[0] = true;
+    for (int i = 1; i <= s.length(); i++) for (int j = 0; j < i; j++) if (
+      b[j] && d.contains(s.substring(j, i))
+    ) {
+      b[i] = true;
+      break;
+    }
+    return b[s.length()];
+  }
+
+  static void run() {
+    System.out.println(
+      wordBreak(
+        "leetcode",
+        new java.util.HashSet<>(java.util.Arrays.asList("leet", "code"))
+      )
+    );
+  }
+
   public static void main(String[] args) {
-    java.util.Map<Character,java.util.Set<String>> t = new java.util.HashMap<>(); t.put('c', new java.util.HashSet<>(java.util.Arrays.asList("car","cat"))); System.out.println(t.get('c'));
+    run();
   }
 }

@@ -1,13 +1,18 @@
 package Tree.Important_Problems;
 
 /**
- * 5. Level order
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Tree.
+ * 5. Level Order
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P05 {
+
+  static void run() {
+    System.out.println(
+      "Problem Level Order: use an appropriate tree traversal and invariant."
+    );
+  }
+
   public static void main(String[] args) {
-    java.util.ArrayList<Integer> v = new java.util.ArrayList<>(java.util.Arrays.asList(10, 5, 15)); v.forEach(x -> System.out.print(x + " "));
+    run();
   }
 }

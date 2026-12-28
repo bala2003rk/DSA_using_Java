@@ -1,13 +1,16 @@
 package Trie.Important_Problems;
 
 /**
- * 43. IP routing
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Trie.
+ * 43. IP Routing
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P43 {
+
+  static void run() {
+    System.out.println("Trie problem: IP Routing");
+  }
+
   public static void main(String[] args) {
-    java.util.Map<Character,java.util.Set<String>> t = new java.util.HashMap<>(); t.put('c', new java.util.HashSet<>(java.util.Arrays.asList("car","cat"))); System.out.println(t.get('c'));
+    run();
   }
 }

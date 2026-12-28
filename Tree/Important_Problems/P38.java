@@ -1,13 +1,18 @@
 package Tree.Important_Problems;
 
 /**
- * 38. Ceil
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Tree.
+ * 38. Ceil in BST
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P38 {
+
+  static void run() {
+    System.out.println(
+      "Problem Ceil in BST: use an appropriate tree traversal and invariant."
+    );
+  }
+
   public static void main(String[] args) {
-    java.util.ArrayList<Integer> v = new java.util.ArrayList<>(java.util.Arrays.asList(10, 5, 15)); v.forEach(x -> System.out.print(x + " "));
+    run();
   }
 }

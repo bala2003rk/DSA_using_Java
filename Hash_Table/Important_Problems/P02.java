@@ -1,13 +1,19 @@
 package Hash_Table.Important_Problems;
 
 /**
- * 2. Open addressing
- *
- * Interview focus: understand invariants, edge cases, and complexity.
- * Approach: apply the operations and invariants of Hash_Table.
+ * 2. Open Addressing Map
+ * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P02 {
+
+  static void run() {
+    java.util.HashMap<String, Integer> map = new java.util.HashMap<>();
+    map.put("apple", 10);
+    map.put("banana", 20);
+    System.out.println(map);
+  }
+
   public static void main(String[] args) {
-    java.util.HashMap<String,Integer> m = new java.util.HashMap<>(); m.put("key", 1); System.out.println(m.get("key"));
+    run();
   }
 }
