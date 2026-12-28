@@ -1,5 +1,6 @@
 package Trie.Important_Problems;
 
+
 /**
  * 6. Longest Common Prefix
  * Interview focus: understand the invariant, edge cases, and complexity.

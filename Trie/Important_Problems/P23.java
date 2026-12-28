@@ -1,5 +1,6 @@
 package Trie.Important_Problems;
 
+
 /**
  * 23. Lexicographical Numbers
  * Interview focus: understand the invariant, edge cases, and complexity.

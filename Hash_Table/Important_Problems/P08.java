@@ -1,5 +1,8 @@
 package Hash_Table.Important_Problems;
 
+import java.util.HashMap;
+import java.util.Map;
+
 /**
  * 8. Longest Substring Without Repeat
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +10,7 @@ package Hash_Table.Important_Problems;
 public class P08 {
 
   static int length(String s) {
-    java.util.Map<Character, Integer> m = new java.util.HashMap<>();
+    Map<Character, Integer> m = new HashMap<>();
     int b = 0;
     for (int i = 0, j = 0; j < s.length(); j++) {
       char c = s.charAt(j);

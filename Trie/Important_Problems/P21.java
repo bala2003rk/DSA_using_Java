@@ -1,5 +1,6 @@
 package Trie.Important_Problems;
 
+
 /**
  * 21. Palindrome Pairs
  * Interview focus: understand the invariant, edge cases, and complexity.

@@ -1,5 +1,7 @@
 package Queue.Important_Problems;
 
+import java.util.ArrayDeque;
+
 /**
  * 7. Queue Using Stacks
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -8,8 +10,8 @@ public class P07 {
 
   static class QStacks {
 
-    java.util.ArrayDeque<Integer> a = new java.util.ArrayDeque<>(),
-      b = new java.util.ArrayDeque<>();
+    ArrayDeque<Integer> a = new ArrayDeque<>(),
+      b = new ArrayDeque<>();
 
     void offer(int x) {
       a.push(x);

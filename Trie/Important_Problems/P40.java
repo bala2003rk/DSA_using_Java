@@ -1,5 +1,6 @@
 package Trie.Important_Problems;
 
+
 /**
  * 40. Compressed Trie
  * Interview focus: understand the invariant, edge cases, and complexity.

@@ -1,14 +1,18 @@
 package Queue.Important_Problems;
 
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.List;
+
 /**
  * 12. Generate Binary Numbers
  * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P12 {
 
-  static java.util.List<String> binary(int n) {
-    java.util.ArrayDeque<String> q = new java.util.ArrayDeque<>();
-    java.util.List<String> r = new java.util.ArrayList<>();
+  static List<String> binary(int n) {
+    ArrayDeque<String> q = new ArrayDeque<>();
+    List<String> r = new ArrayList<>();
     q.offer("1");
     for (int i = 0; i < n; i++) {
       String s = q.poll();

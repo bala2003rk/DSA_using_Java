@@ -1,19 +1,25 @@
 package Hash_Table.Important_Problems;
 
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
 /**
  * 6. Group Anagrams
  * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P06 {
 
-  static java.util.List<java.util.List<String>> group(String[] a) {
-    java.util.Map<String, java.util.List<String>> m = new java.util.HashMap<>();
+  static List<List<String>> group(String[] a) {
+    Map<String, List<String>> m = new HashMap<>();
     for (String s : a) {
       char[] c = s.toCharArray();
-      java.util.Arrays.sort(c);
-      m.computeIfAbsent(new String(c), k -> new java.util.ArrayList<>()).add(s);
+      Arrays.sort(c);
+      m.computeIfAbsent(new String(c), k -> new ArrayList<>()).add(s);
     }
-    return new java.util.ArrayList<>(m.values());
+    return new ArrayList<>(m.values());
   }
 
   static void run() {

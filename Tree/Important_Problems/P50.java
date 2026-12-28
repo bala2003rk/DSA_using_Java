@@ -1,5 +1,6 @@
 package Tree.Important_Problems;
 
+
 /**
  * 50. Segment/Fenwick Trees
  * Interview focus: understand the invariant, edge cases, and complexity.

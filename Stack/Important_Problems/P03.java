@@ -1,5 +1,7 @@
 package Stack.Important_Problems;
 
+import java.util.ArrayDeque;
+
 /**
  * 3. Valid Parentheses
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +9,7 @@ package Stack.Important_Problems;
 public class P03 {
 
   static boolean valid(String s) {
-    java.util.ArrayDeque<Character> st = new java.util.ArrayDeque<>();
+    ArrayDeque<Character> st = new ArrayDeque<>();
     for (char c : s.toCharArray()) {
       if (c == '(' || c == '{' || c == '[') st.push(c);
       else {

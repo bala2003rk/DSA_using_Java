@@ -1,5 +1,7 @@
 package Stack.Important_Problems;
 
+import java.util.ArrayDeque;
+
 /**
  * 12. Infix to Prefix
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -8,8 +10,8 @@ public class P12 {
 
   static class MinS {
 
-    java.util.ArrayDeque<Integer> s = new java.util.ArrayDeque<>(),
-      m = new java.util.ArrayDeque<>();
+    ArrayDeque<Integer> s = new ArrayDeque<>(),
+      m = new ArrayDeque<>();
 
     void push(int x) {
       s.push(x);

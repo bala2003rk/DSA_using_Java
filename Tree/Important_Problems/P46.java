@@ -1,5 +1,6 @@
 package Tree.Important_Problems;
 
+
 /**
  * 46. Maximum Width
  * Interview focus: understand the invariant, edge cases, and complexity.

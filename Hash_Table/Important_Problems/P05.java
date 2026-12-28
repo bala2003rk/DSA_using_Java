@@ -1,5 +1,8 @@
 package Hash_Table.Important_Problems;
 
+import java.util.HashSet;
+import java.util.Set;
+
 /**
  * 5. Contains Duplicate
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +10,7 @@ package Hash_Table.Important_Problems;
 public class P05 {
 
   static boolean duplicate(int[] a) {
-    java.util.Set<Integer> s = new java.util.HashSet<>();
+    Set<Integer> s = new HashSet<>();
     for (int x : a) if (!s.add(x)) return true;
     return false;
   }

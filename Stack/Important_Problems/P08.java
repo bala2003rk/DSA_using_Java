@@ -1,5 +1,7 @@
 package Stack.Important_Problems;
 
+import java.util.ArrayDeque;
+
 /**
  * 8. Largest Rectangle in Histogram
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +9,7 @@ package Stack.Important_Problems;
 public class P08 {
 
   static int largestRectangle(int[] h) {
-    java.util.ArrayDeque<Integer> s = new java.util.ArrayDeque<>();
+    ArrayDeque<Integer> s = new ArrayDeque<>();
     int ans = 0,
       i = 0;
     while (i <= h.length) {

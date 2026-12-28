@@ -1,5 +1,7 @@
 package Hash_Table.Important_Problems;
 
+import java.util.HashMap;
+
 /**
  * 46. Encode and Decode Strings
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +9,7 @@ package Hash_Table.Important_Problems;
 public class P46 {
 
   static void run() {
-    java.util.HashMap<String, Integer> map = new java.util.HashMap<>();
+    HashMap<String, Integer> map = new HashMap<>();
     map.put("apple", 10);
     map.put("banana", 20);
     System.out.println(map);

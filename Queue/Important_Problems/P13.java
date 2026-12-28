@@ -1,5 +1,8 @@
 package Queue.Important_Problems;
 
+import java.util.ArrayDeque;
+import java.util.Arrays;
+
 /**
  * 13. Sliding Window Maximum
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -8,7 +11,7 @@ public class P13 {
 
   static int[] slidingMax(int[] a, int k) {
     int[] r = new int[a.length - k + 1];
-    java.util.ArrayDeque<Integer> d = new java.util.ArrayDeque<>();
+    ArrayDeque<Integer> d = new ArrayDeque<>();
     for (int i = 0; i < a.length; i++) {
       while (!d.isEmpty() && d.peekFirst() < i - k + 1) d.pollFirst();
       while (!d.isEmpty() && a[d.peekLast()] <= a[i]) d.pollLast();
@@ -20,7 +23,7 @@ public class P13 {
 
   static void run() {
     System.out.println(
-      java.util.Arrays.toString(
+      Arrays.toString(
         slidingMax(new int[] { 1, 3, -1, -3, 5, 3, 6, 7 }, 3)
       )
     );

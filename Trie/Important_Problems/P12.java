@@ -1,5 +1,6 @@
 package Trie.Important_Problems;
 
+
 /**
  * 12. Maximum XOR Pair
  * Interview focus: understand the invariant, edge cases, and complexity.

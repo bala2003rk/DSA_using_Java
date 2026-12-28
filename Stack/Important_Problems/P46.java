@@ -1,5 +1,7 @@
 package Stack.Important_Problems;
 
+import java.util.ArrayDeque;
+
 /**
  * 46. Count Bracket Reversals
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +9,7 @@ package Stack.Important_Problems;
 public class P46 {
 
   static void run() {
-    java.util.ArrayDeque<Integer> stack = new java.util.ArrayDeque<>();
+    ArrayDeque<Integer> stack = new ArrayDeque<>();
     stack.push(10);
     stack.push(20);
     stack.push(30);

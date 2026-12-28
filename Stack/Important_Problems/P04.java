@@ -1,5 +1,8 @@
 package Stack.Important_Problems;
 
+import java.util.ArrayDeque;
+import java.util.Arrays;
+
 /**
  * 4. Next Greater Element
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -8,8 +11,8 @@ public class P04 {
 
   static int[] nextGreater(int[] a) {
     int[] r = new int[a.length];
-    java.util.Arrays.fill(r, -1);
-    java.util.ArrayDeque<Integer> s = new java.util.ArrayDeque<>();
+    Arrays.fill(r, -1);
+    ArrayDeque<Integer> s = new ArrayDeque<>();
     for (int i = 0; i < a.length; i++) {
       while (!s.isEmpty() && a[s.peek()] < a[i]) r[s.pop()] = a[i];
       s.push(i);
@@ -19,7 +22,7 @@ public class P04 {
 
   static void run() {
     System.out.println(
-      java.util.Arrays.toString(nextGreater(new int[] { 4, 5, 2, 25, 7 }))
+      Arrays.toString(nextGreater(new int[] { 4, 5, 2, 25, 7 }))
     );
   }
 

@@ -1,5 +1,9 @@
 package Hash_Table.Important_Problems;
 
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+
 /**
  * 3. Two Sum
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +11,7 @@ package Hash_Table.Important_Problems;
 public class P03 {
 
   static int[] twoSum(int[] a, int t) {
-    java.util.Map<Integer, Integer> m = new java.util.HashMap<>();
+    Map<Integer, Integer> m = new HashMap<>();
     for (int i = 0; i < a.length; i++) {
       if (m.containsKey(t - a[i])) return new int[] { m.get(t - a[i]), i };
       m.put(a[i], i);
@@ -17,7 +21,7 @@ public class P03 {
 
   static void run() {
     System.out.println(
-      java.util.Arrays.toString(twoSum(new int[] { 2, 7, 11, 15 }, 9))
+      Arrays.toString(twoSum(new int[] { 2, 7, 11, 15 }, 9))
     );
   }
 

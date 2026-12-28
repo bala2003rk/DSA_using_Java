@@ -1,5 +1,8 @@
 package Hash_Table.Important_Problems;
 
+import java.util.HashSet;
+import java.util.Set;
+
 /**
  * 7. Longest Consecutive Sequence
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +10,7 @@ package Hash_Table.Important_Problems;
 public class P07 {
 
   static int longest(int[] a) {
-    java.util.Set<Integer> s = new java.util.HashSet<>();
+    Set<Integer> s = new HashSet<>();
     for (int x : a) s.add(x);
     int b = 0;
     for (int x : s) {

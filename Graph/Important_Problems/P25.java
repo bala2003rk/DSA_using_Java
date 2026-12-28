@@ -1,5 +1,9 @@
 package Graph.Important_Problems;
 
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
 /**
  * 25. Alien Dictionary
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,11 +11,11 @@ package Graph.Important_Problems;
 public class P25 {
 
   static void run() {
-    java.util.Map<Integer, java.util.List<Integer>> g =
-      new java.util.HashMap<>();
-    g.put(0, java.util.List.of(1, 2));
-    g.put(1, java.util.List.of(0));
-    g.put(2, java.util.List.of(0));
+    Map<Integer, List<Integer>> g =
+      new HashMap<>();
+    g.put(0, List.of(1, 2));
+    g.put(1, List.of(0));
+    g.put(2, List.of(0));
     System.out.println(g);
   }
 

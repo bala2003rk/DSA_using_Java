@@ -1,12 +1,16 @@
 package Trie.Important_Problems;
 
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
+
 /**
  * 19. Word Break
  * Interview focus: understand the invariant, edge cases, and complexity.
  */
 public class P19 {
 
-  static boolean wordBreak(String s, java.util.Set<String> d) {
+  static boolean wordBreak(String s, Set<String> d) {
     boolean[] b = new boolean[s.length() + 1];
     b[0] = true;
     for (int i = 1; i <= s.length(); i++) for (int j = 0; j < i; j++) if (
@@ -22,7 +26,7 @@ public class P19 {
     System.out.println(
       wordBreak(
         "leetcode",
-        new java.util.HashSet<>(java.util.Arrays.asList("leet", "code"))
+        new HashSet<>(Arrays.asList("leet", "code"))
       )
     );
   }

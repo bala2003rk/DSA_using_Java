@@ -1,5 +1,6 @@
 package Trie.Important_Problems;
 
+
 /**
  * 38. Suffix Automaton
  * Interview focus: understand the invariant, edge cases, and complexity.

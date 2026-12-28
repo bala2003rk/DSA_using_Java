@@ -1,5 +1,6 @@
 package Trie.Important_Problems;
 
+
 /**
  * 36. Distinct Substrings
  * Interview focus: understand the invariant, edge cases, and complexity.

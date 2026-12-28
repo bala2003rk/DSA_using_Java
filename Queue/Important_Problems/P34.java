@@ -1,5 +1,7 @@
 package Queue.Important_Problems;
 
+import java.util.ArrayDeque;
+
 /**
  * 34. 01 Matrix
  * Interview focus: understand the invariant, edge cases, and complexity.
@@ -7,7 +9,7 @@ package Queue.Important_Problems;
 public class P34 {
 
   static void run() {
-    java.util.ArrayDeque<Integer> queue = new java.util.ArrayDeque<>();
+    ArrayDeque<Integer> queue = new ArrayDeque<>();
     queue.offer(10);
     queue.offer(20);
     System.out.println("Front=" + queue.peek() + ", size=" + queue.size());
